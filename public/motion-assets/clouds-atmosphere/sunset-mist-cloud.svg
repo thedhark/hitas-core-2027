@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <style>
+    @keyframes cloudDrift { 0%, 100% { transform: translateX(-14px) translateY(0px); } 50% { transform: translateX(14px) translateY(-8px); } }
+    @keyframes cloudBack { 0%, 100% { transform: translateX(10px) translateY(4px); } 50% { transform: translateX(-10px) translateY(-4px); } }
+    .front { animation: cloudDrift 9s ease-in-out infinite; }
+    .back { animation: cloudBack 11s ease-in-out infinite; }
+  </style>
+  <defs>
+    <linearGradient id="cg-3" x1="200" y1="110" x2="200" y2="290" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF7ED" />
+      <stop offset="100%" stop-color="#FED7AA" />
+    </linearGradient>
+  </defs>
+  <g class="back" opacity="0.55">
+    <path d="M 95 235 H 315 C 340 235 358 216 358 193 C 358 172 342 155 322 152 C 314 118 283 94 246 94 C 216 94 190 110 177 134 C 169 130 160 128 150 128 C 122 128 100 150 100 177 C 100 179 100 181 101 183 C 80 187 65 204 65 225 C 65 231 78 235 95 235 Z" fill="#FDBA74" />
+  </g>
+  <g class="front">
+    <path d="M 80 278 H 312 C 342 278 364 256 364 228 C 364 203 345 182 320 179 C 310 138 273 108 229 108 C 193 108 162 128 147 157 C 138 152 127 149 115 149 C 82 149 56 175 56 208 C 56 211 56 214 57 217 C 36 223 22 241 22 261 C 22 271 48 278 80 278 Z" fill="url(#cg-3)" />
+  </g>
+</svg>

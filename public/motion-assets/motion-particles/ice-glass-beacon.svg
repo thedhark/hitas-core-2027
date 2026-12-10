@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <style>
+    @keyframes spinOrbit { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes ringBreath { 0%, 100% { transform: scale(0.92); opacity: 0.45; } 50% { transform: scale(1.08); opacity: 0.95; } }
+    .orbit { transform-origin: 200px 200px; animation: spinOrbit 17s linear infinite; }
+    .ring { transform-origin: 200px 200px; animation: ringBreath 4s ease-in-out infinite; }
+  </style>
+  <defs>
+    <linearGradient id="mpg-4" x1="60" y1="60" x2="340" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#818CF8" />
+    </linearGradient>
+  </defs>
+  <circle cx="200" cy="200" r="118" stroke="url(#mpg-4)" stroke-width="3" stroke-dasharray="10 12" class="ring" />
+  <circle cx="200" cy="200" r="76" stroke="url(#mpg-4)" stroke-width="2" opacity="0.55" class="ring" />
+  <g class="orbit">
+    <circle cx="200" cy="82" r="14" fill="#38BDF8" />
+    <circle cx="318" cy="200" r="10" fill="#818CF8" />
+    <circle cx="200" cy="318" r="12" fill="#38BDF8" />
+    <circle cx="82" cy="200" r="9" fill="#818CF8" />
+    <circle cx="284" cy="116" r="6" fill="#818CF8" />
+    <circle cx="116" cy="284" r="6" fill="#38BDF8" />
+  </g>
+  <circle cx="200" cy="200" r="24" fill="url(#mpg-4)" />
+</svg>

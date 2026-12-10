@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none" shape-rendering="geometricPrecision" role="img" aria-label="HITAS Core Logo">
+  <style>
+    @keyframes hitasCinematicColor {
+      0%, 16% {
+        filter: saturate(0.85) contrast(1) brightness(1);
+      }
+      42%, 58% {
+        filter: saturate(0) contrast(1.5) brightness(1.06);
+      }
+      84%, 100% {
+        filter: saturate(0.85) contrast(1) brightness(1);
+      }
+    }
+
+    @keyframes hitasMonochromeVeil {
+      0%, 18% {
+        opacity: 0;
+      }
+      44%, 56% {
+        opacity: 0.82;
+      }
+      82%, 100% {
+        opacity: 0;
+      }
+    }
+
+    .hitas-cinematic {
+      animation: hitasCinematicColor 10s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
+      will-change: filter;
+    }
+
+    .hitas-bw-veil {
+      animation: hitasMonochromeVeil 10s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
+      will-change: opacity;
+    }
+  </style>
+
+  <defs>
+    <!-- Cosmic gradient base: celestial cyan -> deep space indigo -> nebula violet -> cosmic magenta -->
+    <linearGradient id="hitas-ring-base" x1="88" y1="300" x2="424" y2="212" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE" />
+      <stop offset="24%" stop-color="#4338CA" />
+      <stop offset="50%" stop-color="#7C3AED" />
+      <stop offset="76%" stop-color="#C026D3" />
+      <stop offset="100%" stop-color="#1E1B4B" />
+    </linearGradient>
+
+    <!-- Starlight glass shimmer / reflection -->
+    <linearGradient id="hitas-glass-sheen" x1="120" y1="96" x2="392" y2="416" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.26" />
+      <stop offset="38%" stop-color="#E0E7FF" stop-opacity="0.06" />
+      <stop offset="68%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="100%" stop-color="#A5F3FC" stop-opacity="0.16" />
+    </linearGradient>
+
+    <!-- Cosmic nebula color blooms -->
+    <radialGradient id="bloom-cyan-left" cx="108" cy="268" r="145" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.88" />
+      <stop offset="55%" stop-color="#0EA5E9" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="bloom-blue-bottom" cx="220" cy="400" r="115" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#312E81" stop-opacity="0.72" />
+      <stop offset="60%" stop-color="#4F46E5" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="bloom-magenta-top" cx="325" cy="120" r="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E879F9" stop-opacity="0.82" />
+      <stop offset="55%" stop-color="#9333EA" stop-opacity="0.42" />
+      <stop offset="100%" stop-color="#9333EA" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="bloom-nebula-right" cx="408" cy="245" r="165" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EC4899" stop-opacity="0.82" />
+      <stop offset="48%" stop-color="#7C3AED" stop-opacity="0.58" />
+      <stop offset="100%" stop-color="#1E1B4B" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Diagonal slash cosmic gradient -->
+    <linearGradient id="hitas-slash-grad" x1="84" y1="428" x2="428" y2="84" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE" />
+      <stop offset="28%" stop-color="#4F46E5" />
+      <stop offset="56%" stop-color="#9333EA" />
+      <stop offset="80%" stop-color="#EC4899" />
+      <stop offset="100%" stop-color="#E0E7FF" />
+    </linearGradient>
+
+    <!-- High-contrast cinematic Black & White gradients for monochrome phase -->
+    <linearGradient id="hitas-bw-ring" x1="90" y1="420" x2="422" y2="92" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="35%" stop-color="#1A202C" />
+      <stop offset="65%" stop-color="#090D16" />
+      <stop offset="100%" stop-color="#F8FAFC" />
+    </linearGradient>
+
+    <linearGradient id="hitas-bw-slash" x1="84" y1="428" x2="428" y2="84" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="48%" stop-color="#0B0F19" />
+      <stop offset="100%" stop-color="#FFFFFF" />
+    </linearGradient>
+
+    <!-- Pure vector clip of the two exact split ring arcs (tight 17u half-gap) -->
+    <clipPath id="hitas-split-ring-clip">
+      <path d="M 128.64 359.32 A 164 164 0 0 1 359.32 128.64 L 320.83 167.13 A 110 110 0 0 0 167.13 320.83 Z" />
+      <path d="M 383.36 152.68 A 164 164 0 0 1 152.68 383.36 L 191.17 344.87 A 110 110 0 0 0 344.87 191.17 Z" />
+    </clipPath>
+  </defs>
+
+  <!-- Elevated HITAS Core Mark -->
+  <g class="hitas-cinematic">
+    <g>
+      <!-- Pure vector split ring: smooth antialiased edges, pure color spreads -->
+      <g clip-path="url(#hitas-split-ring-clip)">
+        <rect width="512" height="512" fill="url(#hitas-ring-base)" />
+        <rect width="512" height="512" fill="url(#bloom-cyan-left)" />
+        <rect width="512" height="512" fill="url(#bloom-blue-bottom)" />
+        <rect width="512" height="512" fill="url(#bloom-magenta-top)" />
+        <rect width="512" height="512" fill="url(#bloom-nebula-right)" />
+        <rect width="512" height="512" fill="url(#hitas-glass-sheen)" />
+        <rect class="hitas-bw-veil" width="512" height="512" fill="url(#hitas-bw-ring)" />
+      </g>
+
+      <!-- Smooth Cubic-Bezier Diagonal Tapered Slash -->
+      <path
+        d="M 84 428 C 172 320 321 171 428 84 C 340 192 191 341 84 428 Z"
+        fill="url(#hitas-slash-grad)"
+      />
+      <path
+        d="M 84 428 C 172 320 321 171 428 84 C 340 192 191 341 84 428 Z"
+        fill="url(#hitas-glass-sheen)"
+      />
+      <path
+        class="hitas-bw-veil"
+        d="M 84 428 C 172 320 321 171 428 84 C 340 192 191 341 84 428 Z"
+        fill="url(#hitas-bw-slash)"
+      />
+    </g>
+  </g>
+</svg>
