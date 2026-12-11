@@ -2,7 +2,6 @@ import React, { useId } from 'react';
 import { motion } from 'framer-motion';
 import TriangleBrowserLayout from './TriangleBrowserLayout';
 import PostageStampFrame from './PostageStampFrame';
-import { GLOBAL_LOGOS, GlobalHitasMark } from '../LogoShowcaseSection';
 
 const TriangleBrowserSection = ({ onOpenPage }) => {
     const uid = useId().replace(/:/g, '');
@@ -85,26 +84,6 @@ const TriangleBrowserSection = ({ onOpenPage }) => {
                         'radial-gradient(120% 45% at 50% 0%, #27272a 0%, #18181b 55%, #09090b 100%), linear-gradient(135deg, #18181b 0%, #09090b 60%, #000000 100%)',
                 }}
             >
-                {/* Randomly Placed GlobalHitasMark Logos Inside Panel Edges */}
-                <div className="pointer-events-none absolute -right-10 sm:-right-12 -top-8 sm:-top-10 z-[5] -rotate-[16deg] opacity-85">
-                    <GlobalHitasMark
-                        image={GLOBAL_LOGOS[3].image}
-                        className="w-28 h-28 sm:w-40 sm:h-40 md:w-48 md:h-48 drop-shadow-xl"
-                    />
-                </div>
-                <div className="pointer-events-none absolute -right-6 sm:-right-8 bottom-8 sm:bottom-10 z-[5] -rotate-[8deg] opacity-80">
-                    <GlobalHitasMark
-                        image={GLOBAL_LOGOS[1].image}
-                        className="w-20 h-20 sm:w-28 sm:h-28 md:w-32 md:h-32 drop-shadow-lg"
-                    />
-                </div>
-                <div className="pointer-events-none absolute -left-8 sm:-left-10 -bottom-8 sm:-bottom-10 z-[5] rotate-[22deg] opacity-85">
-                    <GlobalHitasMark
-                        image={GLOBAL_LOGOS[0].image}
-                        className="w-24 h-24 sm:w-32 sm:h-32 md:w-40 md:h-40 drop-shadow-xl"
-                    />
-                </div>
-
                 {/* Content */}
                 <motion.div
                     initial={{ opacity: 0 }}

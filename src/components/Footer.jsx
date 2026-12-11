@@ -138,7 +138,7 @@ export default function Footer({ onNavigate }) {
                     href={item.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="group inline-flex items-center gap-1.5 text-slate-300 hover:text-white transition-colors"
+                    className="group inline-flex items-center gap-1.5 text-sm text-slate-300 hover:text-white transition-colors"
                   >
                     <span>{item.label}</span>
                     <ArrowUpRight className="w-3.5 h-3.5 text-slate-500 group-hover:text-white group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
