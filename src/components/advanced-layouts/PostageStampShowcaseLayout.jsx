@@ -182,6 +182,18 @@ export default function PostageStampShowcaseLayout() {
         </svg>
       </div>
 
+      {/* Dot grid over the blue background, behind the white stamp */}
+      <div
+        className="absolute inset-0 pointer-events-none z-[12]"
+        aria-hidden="true"
+        style={{
+          backgroundImage:
+            'radial-gradient(circle, rgba(226, 232, 240, 0.85) 0%, rgba(148, 163, 184, 0.55) 1.3px, transparent 1.75px)',
+          backgroundSize: '48px 48px',
+          backgroundPosition: '24px 18px',
+        }}
+      />
+
       {/* Centered Stretched White Postage Stamp Card with Full Arogyon Content */}
       <div className="relative z-20 flex-1 w-full flex items-center justify-center px-4 sm:px-8 py-12 sm:py-16">
         <div className="w-full max-w-[960px] flex items-center justify-center">

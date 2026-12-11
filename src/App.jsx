@@ -1,7 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import HeroNextLayoutOptions from './components/advanced-layouts/HeroNextLayoutOptions';
 import TriangleBrowserSection from './components/advanced-layouts/TriangleBrowserSection';
-import GlobalImpactLayout from './components/advanced-layouts/GlobalImpactLayout';
 import CometExploreBanner from './components/advanced-layouts/CometExploreBanner';
 import OnePhotoShowcaseLayout from './components/advanced-layouts/OnePhotoShowcaseLayout';
 import CareersHomeLayout from './components/advanced-layouts/CareersHomeLayout';
@@ -107,7 +106,6 @@ export default function App() {
       <OnePhotoShowcaseLayout />
       <TriangleBrowserSection onOpenPage={handleOpenPage} />
       <CometExploreBanner />
-      <GlobalImpactLayout onOpenPage={handleOpenPage} />
       <CareersHomeLayout onOpenCareers={() => handleOpenPage('careers')} />
       <Footer onNavigate={navigate} />
     </main>
