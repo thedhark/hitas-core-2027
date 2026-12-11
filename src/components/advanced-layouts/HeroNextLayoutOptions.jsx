@@ -273,7 +273,7 @@ export default function HeroNextLayoutOptions({ onNavigate }) {
 
         {/* Centered Cosmic Mark Section */}
         <div className="relative z-10 flex-1 flex flex-col items-center justify-center px-6 py-12 text-center">
-          <CosmicHitasMark className="w-[530px] max-w-[92vw] aspect-square sm:w-[662px] sm:h-[662px] md:w-[794px] md:h-[794px] mb-4" />
+          <CosmicHitasMark className="w-[435px] max-w-[75.44vw] aspect-square sm:w-[543px] md:w-[651px] mb-4" />
         </div>
       </div>
 

@@ -862,11 +862,11 @@ export default function KineticMatrixLayout() {
 const SINGLE_ROW_GLYPHS = [
   'STAR',
   'R', 'E', 'A', 'D', 'Y',
-  'CHECKER',
+  ' ',
   'T', 'O',
   'STAR',
   'M', 'A', 'K', 'E',
-  'CHECKER',
+  ' ',
   'Y', 'O', 'U', 'R',
   'STAR',
   'M', 'A', 'R', 'K',
@@ -874,78 +874,50 @@ const SINGLE_ROW_GLYPHS = [
   'STAR',
 ];
 
-const renderSingleRowGlyph = (col, color = '#FFFFFF') => {
-  const token = SINGLE_ROW_GLYPHS[col];
-  if (token === 'CHECKER') {
-    return <Checkerboard cols={3} rows={3} color={color} />;
-  }
+const renderSingleRowGlyph = (token) => {
+  if (token === ' ') return null;
   if (token === 'STAR') {
     return (
       <svg viewBox="0 0 100 100" className="w-full h-full">
         <polygon
           points="50,14 60,38 86,40 66,57 72,82 50,68 28,82 34,57 14,40 40,38"
           fill="none"
-          stroke={color}
+          stroke="#FFFFFF"
           strokeWidth="8"
           strokeLinejoin="miter"
         />
       </svg>
     );
   }
-  return <BoldLetter char={token} color={color} size={token === 'M' ? 86 : 92} />;
+  return <BoldLetter char={token} size={token === 'M' ? 86 : 92} />;
 };
 
 export function KineticMarkStrip({ className = '', onClick }) {
-  const [frame, setFrame] = useState(0);
   const [impacts, setImpacts] = useState([]);
 
   useEffect(() => {
+    let frame = 0;
+    const autoHits = {
+      4: { col: 3, color: '#00E5FF' },
+      12: { col: 11, color: '#76FF03' },
+      20: { col: 17, color: '#FF2A9D' },
+      28: { col: 24, color: '#FF4D00' },
+    };
     const timer = setInterval(() => {
-      setFrame((prev) => {
-        const next = (prev + 1) % TOTAL_FRAMES;
-        const autoHits = {
-          4: { col: 3, color: '#00E5FF' },
-          12: { col: 11, color: '#76FF03' },
-          20: { col: 17, color: '#FF2A9D' },
-          28: { col: 24, color: '#FF4D00' },
-        };
-        const hit = autoHits[next];
-        if (hit) {
-          const id = Date.now() + Math.random();
-          setImpacts((curr) => [...curr.slice(-3), { id, ...hit, age: 0 }]);
-        }
-        setImpacts((curr) =>
-          curr
-            .map((imp) => ({ ...imp, age: imp.age + 1 }))
-            .filter((imp) => imp.age < 6)
-        );
-        return next;
+      frame = (frame + 1) % TOTAL_FRAMES;
+      const hit = autoHits[frame];
+      const impact = hit ? { id: Date.now(), ...hit, age: 0 } : null;
+
+      setImpacts((current) => {
+        if (!impact && current.length === 0) return current;
+        const active = current
+          .map((item) => ({ ...item, age: item.age + 1 }))
+          .filter((item) => item.age < 6);
+        return impact ? [...active, impact] : active;
       });
     }, FRAME_MS);
     return () => clearInterval(timer);
   }, []);
-
-  const getTileState = (col) => {
-    const startFrame = Math.round(1 + col * 0.85);
-    const settleFrame = startFrame + 6;
-    if (frame < startFrame) return { mode: 'empty' };
-    if (frame >= settleFrame) return { mode: 'settled' };
-
-    const step = frame - startFrame;
-    const neonA = NEON_PALETTE[(col * 3 + step) % NEON_PALETTE.length];
-    const neonB = NEON_PALETTE[(col * 5 + 2) % NEON_PALETTE.length];
-
-    if (step === 0) {
-      return col % 3 === 0 ? { mode: 'solid', color: '#FFFFFF' } : { mode: 'solid', color: neonA };
-    }
-    if (step === 1 || step === 2) {
-      return { mode: 'glyph', color: neonA, bg: col % 4 === 1 ? '#000000' : neonB + '22' };
-    }
-    if (step === 3) {
-      return col % 2 === 0 ? { mode: 'solid', color: '#FFFFFF' } : { mode: 'glyph', color: neonB };
-    }
-    return { mode: 'glyph', color: neonA };
-  };
 
   return (
     <button
@@ -955,11 +927,10 @@ export function KineticMarkStrip({ className = '', onClick }) {
       className={`relative block w-full h-full overflow-hidden bg-[#000000] cursor-pointer focus:outline-none ${className}`}
     >
       <div
-        className="relative z-20 w-full h-full grid grid-rows-1 gap-[1px] bg-[#3A3A3A]"
+        className="relative z-20 w-full h-full grid grid-rows-1"
         style={{ gridTemplateColumns: `repeat(${SINGLE_ROW_GLYPHS.length}, minmax(0, 1fr))` }}
       >
-        {SINGLE_ROW_GLYPHS.map((_, col) => {
-          const state = getTileState(col);
+        {SINGLE_ROW_GLYPHS.map((token, col) => {
           let activeImpact = null;
           let impactDist = 99;
           for (const imp of impacts) {
@@ -974,34 +945,15 @@ export function KineticMarkStrip({ className = '', onClick }) {
           const glitchShift = isGlitching
             ? ((activeImpact.age + col) % 2 === 0 ? 1 : -1) * (impactDist === 0 ? 6 : 3)
             : 0;
-          const glitchBg =
-            isGlitching && impactDist === 0 && activeImpact.age === 0
-              ? '#FFFFFF'
-              : isGlitching && impactDist === 1 && activeImpact.age === 1
-              ? activeImpact.color
-              : null;
-          const glitchGlyphColor =
-            isGlitching && impactDist === 0 && activeImpact.age === 0
-              ? '#000000'
-              : isGlitching
-              ? activeImpact.color
-              : null;
-
           return (
             <div
               key={col}
-              className="relative w-full h-full overflow-hidden"
+              className="relative w-full h-full"
               style={{
-                backgroundColor: glitchBg
-                  ? glitchBg
-                  : state.mode === 'solid'
-                  ? state.color
-                  : state.bg || '#000000',
                 transform: glitchShift ? `translateX(${glitchShift}px)` : undefined,
               }}
             >
-              {state.mode === 'glyph' && renderSingleRowGlyph(col, glitchGlyphColor || state.color)}
-              {state.mode === 'settled' && renderSingleRowGlyph(col, glitchGlyphColor || '#FFFFFF')}
+              {renderSingleRowGlyph(token)}
             </div>
           );
         })}
@@ -1051,16 +1003,6 @@ export function KineticMarkStrip({ className = '', onClick }) {
                   stroke={imp.color}
                   strokeWidth={strokeW * 0.85}
                 />
-                {imp.age < 3 && (
-                  <rect
-                    x={Math.max(0, cx - spread * 1.3)}
-                    y={cy + jitter - 4}
-                    width={spread * 2.6}
-                    height={5}
-                    fill={imp.age === 0 ? '#FFFFFF' : imp.color}
-                    opacity={0.85}
-                  />
-                )}
               </g>
             );
           })}
