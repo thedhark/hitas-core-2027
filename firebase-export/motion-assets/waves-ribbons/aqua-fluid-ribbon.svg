@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <style>
+    @keyframes waveFlow1 { 0%, 100% { transform: translateX(-16px) translateY(0px); } 50% { transform: translateX(16px) translateY(-10px); } }
+    @keyframes waveFlow2 { 0%, 100% { transform: translateX(14px) translateY(6px); } 50% { transform: translateX(-14px) translateY(-6px); } }
+    .w1 { animation: waveFlow1 5.5s ease-in-out infinite; }
+    .w2 { animation: waveFlow2 7s ease-in-out infinite; }
+  </style>
+  <defs>
+    <linearGradient id="wg-1" x1="0" y1="200" x2="400" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06D6F2" />
+      <stop offset="50%" stop-color="#0EA5E9" />
+      <stop offset="100%" stop-color="#2563EB" />
+    </linearGradient>
+  </defs>
+  <g class="w2" opacity="0.45">
+    <path d="M -30 230 C 60 150, 140 290, 230 210 C 310 140, 360 250, 430 190 L 430 275 C 350 325, 280 225, 200 285 C 120 345, 40 225, -30 295 Z" fill="url(#wg-1)" />
+  </g>
+  <g class="w1">
+    <path d="M -30 185 C 65 110, 145 255, 235 170 C 315 95, 365 215, 430 150 L 430 215 C 360 265, 290 160, 210 225 C 125 295, 45 175, -30 245 Z" fill="url(#wg-1)" />
+  </g>
+</svg>

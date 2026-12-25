@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <style>
+    @keyframes splashPulse { 0%, 100% { transform: scale(1) rotate(0deg); } 50% { transform: scale(1.06) rotate(4deg); } }
+    @keyframes dropFloat { 0%, 100% { transform: translate(0, 0) scale(1); opacity: 0.9; } 50% { transform: translate(4px, -6px) scale(1.18); opacity: 1; } }
+    .main { transform-origin: 200px 200px; animation: splashPulse 5.6s ease-in-out infinite; }
+    .drop { transform-origin: 200px 200px; animation: dropFloat 3.6s ease-in-out infinite; }
+    .d1 { animation-delay: 0.6s; }
+    .d2 { animation-delay: 1.2s; }
+  </style>
+  <defs>
+    <linearGradient id="g-1" x1="40" y1="40" x2="360" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06D6F2" />
+      <stop offset="55%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#7C3AED" />
+    </linearGradient>
+    <linearGradient id="s-1" x1="200" y1="60" x2="200" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <g class="main">
+    <path d="M 359.7 200.0 C 359.7 211.4, 286.9 214.3, 277.6 234.2 C 268.4 254.1, 313.3 310.3, 304.1 319.4 C 294.8 328.6, 245.4 285.6, 222.2 289.2 C 199.1 292.7, 178.5 344.1, 165.0 340.5 C 151.4 337.0, 157.9 281.3, 140.8 268.0 C 123.7 254.7, 67.0 272.0, 62.4 260.7 C 57.8 249.3, 113.5 220.3, 113.3 200.0 C 113.1 179.7, 56.6 150.2, 61.1 138.8 C 65.7 127.4, 122.9 144.1, 140.4 131.6 C 157.9 119.1, 152.4 67.4, 166.0 63.8 C 179.7 60.2, 201.2 105.2, 222.4 110.0 C 243.7 114.9, 284.3 83.4, 293.5 92.7 C 302.7 102.0, 266.6 147.9, 277.6 165.8 C 288.6 183.7, 359.6 188.6, 359.7 200.0 Z" fill="url(#g-1)" />
+    <path d="M 289.0 195.0 C 288.9 205.2, 260.0 212.7, 252.3 225.5 C 244.6 238.2, 252.4 266.2, 242.8 271.3 C 233.3 276.5, 211.2 255.9, 195.0 256.3 C 178.8 256.8, 155.1 279.1, 145.4 274.1 C 135.7 269.0, 143.6 239.1, 136.8 226.0 C 130.0 212.8, 103.9 204.8, 104.9 195.0 C 105.8 185.2, 135.2 179.5, 142.4 167.0 C 149.6 154.6, 139.4 125.2, 148.2 120.3 C 156.9 115.3, 178.9 138.0, 195.0 137.2 C 211.1 136.3, 235.3 110.8, 244.9 115.3 C 254.6 119.8, 245.6 150.9, 253.0 164.2 C 260.3 177.5, 289.1 184.8, 289.0 195.0 Z" fill="url(#s-1)" />
+    <circle cx="335.5" cy="175.1" r="12.4" fill="url(#g-1)" class="drop d0" /><circle cx="318.5" cy="311.5" r="8.4" fill="url(#g-1)" class="drop d1" /><circle cx="195.7" cy="346.7" r="7.5" fill="url(#g-1)" class="drop d2" /><circle cx="87.4" cy="284.2" r="10.1" fill="url(#g-1)" class="drop d0" /><circle cx="46.1" cy="148.0" r="8.7" fill="url(#g-1)" class="drop d1" /><circle cx="179.4" cy="58.1" r="6.9" fill="url(#g-1)" class="drop d2" /><circle cx="294.1" cy="75.5" r="10.4" fill="url(#g-1)" class="drop d0" />
+  </g>
+</svg>

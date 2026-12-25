@@ -1,0 +1,348 @@
+{
+  "categories": [
+    {
+      "id": "vector-splashes",
+      "title": "Vector Splash",
+      "description": "Fluid organic vector splashes, liquid blobs, and morphing droplets."
+    },
+    {
+      "id": "paint-splashes",
+      "title": "Paint Splash",
+      "description": "High-contrast artistic paint splatters, pigment bursts, and ink drops."
+    },
+    {
+      "id": "fireworks-crackers",
+      "title": "Crackers & Fireworks",
+      "description": "Animated radial cracker bursts, sparkler trails, and celebration confetti."
+    },
+    {
+      "id": "clouds-atmosphere",
+      "title": "Clouds & Atmosphere",
+      "description": "Drifting layered clouds, soft volumetric puffs, and airy sky formations."
+    },
+    {
+      "id": "waves-ribbons",
+      "title": "Waves & Ribbons",
+      "description": "Flowing multi-layer vector waves and smooth kinetic ribbons."
+    },
+    {
+      "id": "motion-particles",
+      "title": "Motion Particles & Bursts",
+      "description": "Pulsing rings, orbital sparkles, and kinetic energy bursts."
+    }
+  ],
+  "assets": [
+    {
+      "id": "vector-splashes/cyan-wave-splash.svg",
+      "category": "vector-splashes",
+      "name": "Cyan Wave Splash",
+      "filename": "cyan-wave-splash.svg",
+      "tags": [
+        "fluid",
+        "cyan",
+        "hero"
+      ],
+      "url": "/motion-assets/vector-splashes/cyan-wave-splash.svg",
+      "localPath": "C:\\Users\\DharK\\Downloads\\motion design assets\\vector-splashes\\cyan-wave-splash.svg"
+    },
+    {
+      "id": "vector-splashes/magenta-liquid-splash.svg",
+      "category": "vector-splashes",
+      "name": "Magenta Liquid Splash",
+      "filename": "magenta-liquid-splash.svg",
+      "tags": [
+        "liquid",
+        "vibrant",
+        "organic"
+      ],
+      "url": "/motion-assets/vector-splashes/magenta-liquid-splash.svg",
+      "localPath": "C:\\Users\\DharK\\Downloads\\motion design assets\\vector-splashes\\magenta-liquid-splash.svg"
+    },
+    {
+      "id": "vector-splashes/solar-amber-splash.svg",
+      "category": "vector-splashes",
+      "name": "Solar Amber Splash",
+      "filename": "solar-amber-splash.svg",
+      "tags": [
+        "warm",
+        "amber",
+        "blob"
+      ],
+      "url": "/motion-assets/vector-splashes/solar-amber-splash.svg",
+      "localPath": "C:\\Users\\DharK\\Downloads\\motion design assets\\vector-splashes\\solar-amber-splash.svg"
+    },
+    {
+      "id": "vector-splashes/ocean-mint-splash.svg",
+      "category": "vector-splashes",
+      "name": "Ocean Mint Splash",
+      "filename": "ocean-mint-splash.svg",
+      "tags": [
+        "mint",
+        "aqua",
+        "smooth"
+      ],
+      "url": "/motion-assets/vector-splashes/ocean-mint-splash.svg",
+      "localPath": "C:\\Users\\DharK\\Downloads\\motion design assets\\vector-splashes\\ocean-mint-splash.svg"
+    },
+    {
+      "id": "paint-splashes/cobalt-paint-splatter.svg",
+      "category": "paint-splashes",
+      "name": "Cobalt Paint Splatter",
+      "filename": "cobalt-paint-splatter.svg",
+      "tags": [
+        "paint",
+        "splatter",
+        "blue"
+      ],
+      "url": "/motion-assets/paint-splashes/cobalt-paint-splatter.svg",
+      "localPath": "C:\\Users\\DharK\\Downloads\\motion design assets\\paint-splashes\\cobalt-paint-splatter.svg"
+    },
+    {
+      "id": "paint-splashes/crimson-ink-burst.svg",
+      "category": "paint-splashes",
+      "name": "Crimson Ink Burst",
+      "filename": "crimson-ink-burst.svg",
+      "tags": [
+        "ink",
+        "paint",
+        "crimson"
+      ],
+      "url": "/motion-assets/paint-splashes/crimson-ink-burst.svg",
+      "localPath": "C:\\Users\\DharK\\Downloads\\motion design assets\\paint-splashes\\crimson-ink-burst.svg"
+    },
+    {
+      "id": "paint-splashes/violet-pigment-drop.svg",
+      "category": "paint-splashes",
+      "name": "Violet Pigment Drop",
+      "filename": "violet-pigment-drop.svg",
+      "tags": [
+        "pigment",
+        "artistic",
+        "violet"
+      ],
+      "url": "/motion-assets/paint-splashes/violet-pigment-drop.svg",
+      "localPath": "C:\\Users\\DharK\\Downloads\\motion design assets\\paint-splashes\\violet-pigment-drop.svg"
+    },
+    {
+      "id": "paint-splashes/obsidian-mono-splash.svg",
+      "category": "paint-splashes",
+      "name": "Obsidian Ink Splash",
+      "filename": "obsidian-mono-splash.svg",
+      "tags": [
+        "ink",
+        "monochrome",
+        "black"
+      ],
+      "url": "/motion-assets/paint-splashes/obsidian-mono-splash.svg",
+      "localPath": "C:\\Users\\DharK\\Downloads\\motion design assets\\paint-splashes\\obsidian-mono-splash.svg"
+    },
+    {
+      "id": "fireworks-crackers/hitas-spectrum-cracker.svg",
+      "category": "fireworks-crackers",
+      "name": "HITAS Spectrum Cracker",
+      "filename": "hitas-spectrum-cracker.svg",
+      "tags": [
+        "cracker",
+        "celebration",
+        "burst"
+      ],
+      "url": "/motion-assets/fireworks-crackers/hitas-spectrum-cracker.svg",
+      "localPath": "C:\\Users\\DharK\\Downloads\\motion design assets\\fireworks-crackers\\hitas-spectrum-cracker.svg"
+    },
+    {
+      "id": "fireworks-crackers/gold-sparkler-burst.svg",
+      "category": "fireworks-crackers",
+      "name": "Gold Sparkler Burst",
+      "filename": "gold-sparkler-burst.svg",
+      "tags": [
+        "firework",
+        "gold",
+        "sparkler"
+      ],
+      "url": "/motion-assets/fireworks-crackers/gold-sparkler-burst.svg",
+      "localPath": "C:\\Users\\DharK\\Downloads\\motion design assets\\fireworks-crackers\\gold-sparkler-burst.svg"
+    },
+    {
+      "id": "fireworks-crackers/neon-confetti-pop.svg",
+      "category": "fireworks-crackers",
+      "name": "Neon Confetti Pop",
+      "filename": "neon-confetti-pop.svg",
+      "tags": [
+        "confetti",
+        "party",
+        "cracker"
+      ],
+      "url": "/motion-assets/fireworks-crackers/neon-confetti-pop.svg",
+      "localPath": "C:\\Users\\DharK\\Downloads\\motion design assets\\fireworks-crackers\\neon-confetti-pop.svg"
+    },
+    {
+      "id": "fireworks-crackers/emerald-sky-firework.svg",
+      "category": "fireworks-crackers",
+      "name": "Emerald Sky Firework",
+      "filename": "emerald-sky-firework.svg",
+      "tags": [
+        "firework",
+        "radial",
+        "pulse"
+      ],
+      "url": "/motion-assets/fireworks-crackers/emerald-sky-firework.svg",
+      "localPath": "C:\\Users\\DharK\\Downloads\\motion design assets\\fireworks-crackers\\emerald-sky-firework.svg"
+    },
+    {
+      "id": "clouds-atmosphere/sky-daylight-cloud.svg",
+      "category": "clouds-atmosphere",
+      "name": "Sky Daylight Cloud",
+      "filename": "sky-daylight-cloud.svg",
+      "tags": [
+        "cloud",
+        "sky",
+        "soft"
+      ],
+      "url": "/motion-assets/clouds-atmosphere/sky-daylight-cloud.svg",
+      "localPath": "C:\\Users\\DharK\\Downloads\\motion design assets\\clouds-atmosphere\\sky-daylight-cloud.svg"
+    },
+    {
+      "id": "clouds-atmosphere/horizon-cyan-cloud.svg",
+      "category": "clouds-atmosphere",
+      "name": "Horizon Cyan Cloud",
+      "filename": "horizon-cyan-cloud.svg",
+      "tags": [
+        "cloud",
+        "cyan",
+        "drift"
+      ],
+      "url": "/motion-assets/clouds-atmosphere/horizon-cyan-cloud.svg",
+      "localPath": "C:\\Users\\DharK\\Downloads\\motion design assets\\clouds-atmosphere\\horizon-cyan-cloud.svg"
+    },
+    {
+      "id": "clouds-atmosphere/sunset-mist-cloud.svg",
+      "category": "clouds-atmosphere",
+      "name": "Sunset Mist Cloud",
+      "filename": "sunset-mist-cloud.svg",
+      "tags": [
+        "cloud",
+        "warm",
+        "mist"
+      ],
+      "url": "/motion-assets/clouds-atmosphere/sunset-mist-cloud.svg",
+      "localPath": "C:\\Users\\DharK\\Downloads\\motion design assets\\clouds-atmosphere\\sunset-mist-cloud.svg"
+    },
+    {
+      "id": "clouds-atmosphere/slate-storm-cloud.svg",
+      "category": "clouds-atmosphere",
+      "name": "Slate Layered Cloud",
+      "filename": "slate-storm-cloud.svg",
+      "tags": [
+        "cloud",
+        "slate",
+        "atmosphere"
+      ],
+      "url": "/motion-assets/clouds-atmosphere/slate-storm-cloud.svg",
+      "localPath": "C:\\Users\\DharK\\Downloads\\motion design assets\\clouds-atmosphere\\slate-storm-cloud.svg"
+    },
+    {
+      "id": "waves-ribbons/aqua-fluid-ribbon.svg",
+      "category": "waves-ribbons",
+      "name": "Aqua Fluid Ribbon",
+      "filename": "aqua-fluid-ribbon.svg",
+      "tags": [
+        "wave",
+        "ribbon",
+        "aqua"
+      ],
+      "url": "/motion-assets/waves-ribbons/aqua-fluid-ribbon.svg",
+      "localPath": "C:\\Users\\DharK\\Downloads\\motion design assets\\waves-ribbons\\aqua-fluid-ribbon.svg"
+    },
+    {
+      "id": "waves-ribbons/prism-spectrum-wave.svg",
+      "category": "waves-ribbons",
+      "name": "Prism Spectrum Wave",
+      "filename": "prism-spectrum-wave.svg",
+      "tags": [
+        "wave",
+        "spectrum",
+        "flow"
+      ],
+      "url": "/motion-assets/waves-ribbons/prism-spectrum-wave.svg",
+      "localPath": "C:\\Users\\DharK\\Downloads\\motion design assets\\waves-ribbons\\prism-spectrum-wave.svg"
+    },
+    {
+      "id": "waves-ribbons/coral-horizon-wave.svg",
+      "category": "waves-ribbons",
+      "name": "Coral Horizon Wave",
+      "filename": "coral-horizon-wave.svg",
+      "tags": [
+        "wave",
+        "coral",
+        "warm"
+      ],
+      "url": "/motion-assets/waves-ribbons/coral-horizon-wave.svg",
+      "localPath": "C:\\Users\\DharK\\Downloads\\motion design assets\\waves-ribbons\\coral-horizon-wave.svg"
+    },
+    {
+      "id": "waves-ribbons/indigo-deep-ribbon.svg",
+      "category": "waves-ribbons",
+      "name": "Indigo Deep Ribbon",
+      "filename": "indigo-deep-ribbon.svg",
+      "tags": [
+        "wave",
+        "indigo",
+        "deep"
+      ],
+      "url": "/motion-assets/waves-ribbons/indigo-deep-ribbon.svg",
+      "localPath": "C:\\Users\\DharK\\Downloads\\motion design assets\\waves-ribbons\\indigo-deep-ribbon.svg"
+    },
+    {
+      "id": "motion-particles/cyan-orbital-pulse.svg",
+      "category": "motion-particles",
+      "name": "Cyan Orbital Pulse",
+      "filename": "cyan-orbital-pulse.svg",
+      "tags": [
+        "orbit",
+        "particles",
+        "pulse"
+      ],
+      "url": "/motion-assets/motion-particles/cyan-orbital-pulse.svg",
+      "localPath": "C:\\Users\\DharK\\Downloads\\motion design assets\\motion-particles\\cyan-orbital-pulse.svg"
+    },
+    {
+      "id": "motion-particles/magenta-quantum-ring.svg",
+      "category": "motion-particles",
+      "name": "Magenta Quantum Ring",
+      "filename": "magenta-quantum-ring.svg",
+      "tags": [
+        "quantum",
+        "ring",
+        "spin"
+      ],
+      "url": "/motion-assets/motion-particles/magenta-quantum-ring.svg",
+      "localPath": "C:\\Users\\DharK\\Downloads\\motion design assets\\motion-particles\\magenta-quantum-ring.svg"
+    },
+    {
+      "id": "motion-particles/amber-solar-orbit.svg",
+      "category": "motion-particles",
+      "name": "Amber Solar Orbit",
+      "filename": "amber-solar-orbit.svg",
+      "tags": [
+        "solar",
+        "orbit",
+        "amber"
+      ],
+      "url": "/motion-assets/motion-particles/amber-solar-orbit.svg",
+      "localPath": "C:\\Users\\DharK\\Downloads\\motion design assets\\motion-particles\\amber-solar-orbit.svg"
+    },
+    {
+      "id": "motion-particles/ice-glass-beacon.svg",
+      "category": "motion-particles",
+      "name": "Ice Glass Beacon",
+      "filename": "ice-glass-beacon.svg",
+      "tags": [
+        "beacon",
+        "particles",
+        "ui"
+      ],
+      "url": "/motion-assets/motion-particles/ice-glass-beacon.svg",
+      "localPath": "C:\\Users\\DharK\\Downloads\\motion design assets\\motion-particles\\ice-glass-beacon.svg"
+    }
+  ]
+}
