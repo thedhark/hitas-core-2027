@@ -9,7 +9,6 @@ import Footer from './components/Footer';
 import LegalPage, { resolveLegalDocFromPath } from './components/LegalPage';
 import AboutPage from './components/AboutPage';
 import CareersPage from './components/CareersPage';
-import MotionAssetsPage from './components/MotionAssetsPage';
 
 export default function App() {
   const [pathname, setPathname] = useState(() => window.location.pathname);
@@ -58,15 +57,6 @@ export default function App() {
     return (
       <div className="min-h-screen w-full bg-white text-slate-900 overflow-x-hidden">
         <CareersPage onNavigate={navigate} />
-        <Footer onNavigate={navigate} />
-      </div>
-    );
-  }
-
-  if (cleanPath === '/motion-assets') {
-    return (
-      <div className="min-h-screen w-full bg-white text-slate-900 overflow-x-hidden">
-        <MotionAssetsPage onNavigate={navigate} />
         <Footer onNavigate={navigate} />
       </div>
     );

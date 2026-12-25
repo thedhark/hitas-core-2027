@@ -13,9 +13,9 @@ const ECOSYSTEM_LINKS = [
 const LEGAL_LINKS = [
   { label: 'Terms of Service', shortLabel: 'Terms', path: '/terms-of-service' },
   { label: 'Privacy Policy', shortLabel: 'Privacy', path: '/privacy-policy' },
+  { label: 'Cancellation & Refunds', shortLabel: 'Refunds', path: '/refund-policy' },
   { label: 'Conditions', shortLabel: 'Conditions', path: '/conditions' },
-  { label: 'Data Policy', shortLabel: 'Policy', path: '/data-policy' },
-  { label: 'Motion Assets', shortLabel: 'Assets', path: '/motion-assets' }
+  { label: 'Data & API Policy', shortLabel: 'Data Policy', path: '/data-policy' }
 ];
 
 const SOCIAL_LINKS = [
