@@ -23,65 +23,65 @@ export const LEGAL_DOCS = {
     title: 'Terms of Service',
     updated: 'Effective Date: December 25, 2026',
     summary:
-      'Governing terms for HITAS CORE VEXITY (OPC) PRIVATE LIMITED websites, APIs, payment workflows, and connected ecosystem platforms including Arogyon, Hitas BI, MedFlames, and Triangle Browser.',
+      'Governing terms for HITAS CORE VEXITY (OPC) PRIVATE LIMITED websites, APIs, creator & partner workflows, payment services, and connected ecosystem platforms including Arogyon, Hitas BI, MedFlames, and Triangle Browser.',
     sections: [
       {
         heading: '1. Parent Operator, Scope & Ecosystem Agreement',
         body: [
-          'These Terms of Service ("Terms") constitute a legally binding agreement between you ("User", "Customer", "Partner", or "Organization") and HITAS CORE VEXITY (OPC) PRIVATE LIMITED (CIN: U62099KA2025OPC210881), having its registered office at Plot No. 77, JBR Tech Park, Whitefield, Bangalore South, Bengaluru, Karnataka 560066, India ("HITAS Core", "we", "us", or "our").',
+          'These Terms of Service ("Terms") constitute a legally binding agreement between you ("User", "Customer", "Creator", "Developer", "Partner", or "Organization") and HITAS CORE VEXITY (OPC) PRIVATE LIMITED (CIN: U62099KA2025OPC210881), having its registered office at Plot No. 77, JBR Tech Park, Whitefield, Bangalore South, Bengaluru, Karnataka 560066, India ("HITAS Core", "we", "us", or "our").',
           'HITAS Core is the parent technology company operating hitascore.com and governing our connected digital infrastructure and product ecosystem, including Arogyon (arogyon.com — healthcare discovery, appointment booking, home-care coordination, memberships, and health-record management), Hitas BI (hitasbi.com — clinical and enterprise business intelligence), MedFlames (medflames.com — clinical knowledge systems), Triangle Browser (trianglebrowser.com — sovereign web client), and HITAS Core Enterprise APIs and messaging integrations.',
-          'By accessing or using any HITAS Core website, application, API, or payment-enabled service, you agree to be bound by these Terms together with our Privacy Policy, Cancellation, Refund & Financial Policy, Conditions & Acceptable Use Policy, and Data Governance & API Policy. Where a specific ecosystem product publishes product-specific terms (such as Arogyon User Terms or Healthcare Partner Terms), both sets of terms apply harmoniously, with product-specific clinical or marketplace rules governing that product workflow.',
+          'By accessing or using any HITAS Core website, application, API, or payment-enabled service, you agree to be bound by these Terms together with our Privacy Policy, Cancellation, Refund & Financial Policy, Conditions & Acceptable Use Policy, and Data Governance & API Policy. Where a specific ecosystem product publishes product-specific terms, both sets of terms apply harmoniously, with product-specific rules governing that workflow.',
         ],
       },
       {
-        heading: '2. Eligibility, Accounts & Caregiver/Guardian Authority',
+        heading: '2. Eligibility, Accounts & Authority',
         body: [
-          'You must be at least 18 years of age and legally competent to contract under the Indian Contract Act, 1872, to create an account, enter into commercial agreements, or authorize payments. Organizations and healthcare partners represent that the individual accepting these Terms is duly authorized to bind the entity.',
-          'You must provide accurate, complete, and current registration, business, and contact details. You are solely responsible for safeguarding your account credentials, API keys, webhook secrets, and signed-in devices. Never share passwords, OTPs, or payment PINs with anyone, including healthcare providers or anyone claiming to represent support.',
+          'You must be at least 18 years of age and legally competent to contract under the Indian Contract Act, 1872, to create an account, publish content or services, enter into commercial agreements, or authorize payments. Organizations, creators, and healthcare partners represent that the individual accepting these Terms is duly authorized to bind the entity.',
+          'You must provide accurate, complete, and current registration, business, and contact details. You are solely responsible for safeguarding your account credentials, API keys, webhook secrets, and signed-in devices. Never share passwords, OTPs, or payment PINs with anyone.',
           'On healthcare platforms such as Arogyon, you may manage another adult’s profile only with their explicit permission or lawful authority. A parent or lawful guardian must manage profiles and records for minors under 18. Independent child accounts are not offered.',
         ],
       },
       {
-        heading: '3. Healthcare Marketplace Boundaries & AI Assistant Disclosures',
+        heading: '3. Healthcare & Platform Service Boundaries',
         body: [
-          'HITAS Core and Arogyon operate technology infrastructure and healthcare discovery marketplaces. Neither HITAS Core nor Arogyon provides emergency medical services, teleconsultations, video or audio consultations, online medical diagnosis, online prescribing, medicine sales, or inpatient clinical management. For any urgent symptoms or medical emergency, contact local emergency services immediately.',
-          'Appointments, packages, and home-care services listed on Arogyon are delivered independently by the identified hospital, clinic, or healthcare practitioner, who retains sole responsibility for clinical judgment, professional credentials, patient consent, and clinical records. Verified listings indicate document review and do not constitute a guarantee of clinical outcome or continuous slot availability.',
-          'Where an optional AI assistant is enabled to help navigate listings or workflows via text, voice, or attached photos, generated outputs are informational only, may be incomplete, and do not establish a clinician-patient relationship, diagnose any condition, prescribe treatment, or confirm a booking or payment.',
+          'HITAS Core and Arogyon operate technology infrastructure and discovery marketplaces. Neither HITAS Core nor Arogyon provides emergency medical services, teleconsultations, video or audio consultations, online medical diagnosis, online prescribing, medicine sales, or inpatient clinical management. For any urgent symptoms or medical emergency, contact local emergency services immediately.',
+          'Appointments, packages, and home-care services listed on Arogyon are delivered independently by the identified hospital, clinic, or healthcare practitioner, who retains sole responsibility for clinical judgment, professional credentials, patient consent, and clinical records.',
+          'Where an optional AI assistant is enabled to help navigate listings or workflows via text, voice, or attached media, generated outputs are informational only, may be incomplete, and do not establish a clinician-patient relationship, diagnose any condition, prescribe treatment, or confirm a booking or payment.',
         ],
       },
       {
-        heading: '4. Enterprise APIs, Webhooks & Third-Party Platform Integrations',
+        heading: '4. Creators, Developers, Enterprise APIs & Messaging Integrations',
         body: [
-          'Access to HITAS Core APIs, analytics pipelines (Hitas BI), and enterprise messaging integrations (including Meta WhatsApp Business Platform, TRAI DLT-registered SMS gateways, and transactional email infrastructure) requires valid authorization and adherence to our Data Governance & API Policy.',
-          'Organizations using automated messaging or webhook integrations must maintain verifiable end-user opt-in consent, honor opt-out requests immediately, comply with Meta Business Messaging Policies and TRAI Telecom Commercial Communications Customer Preference Regulations (TCCCPR), and refrain from spoofing, spamming, or unauthorized cross-tenant access.',
+          'Access to HITAS Core APIs, analytics pipelines (Hitas BI), creator/partner tools, and enterprise messaging integrations (including Meta WhatsApp Business Platform, TRAI DLT-registered SMS gateways, and transactional email infrastructure) requires valid authorization and adherence to our Data Governance & API Policy.',
+          'Organizations, creators, and developers using automated messaging or webhook integrations must maintain verifiable end-user opt-in consent, honor opt-out requests immediately, comply with Meta Business Messaging Policies and TRAI Telecom Commercial Communications Customer Preference Regulations (TCCCPR), and refrain from spoofing, spamming, or unauthorized cross-tenant access.',
         ],
       },
       {
-        heading: '5. Payments, Gateways, Pricing & Tax Invoices',
+        heading: '5. Payments, Payment Aggregators, Pricing & Tax Invoices',
         body: [
-          'Payments across HITAS Core and ecosystem properties are processed through authorized payment gateways and financial partners (including Razorpay, UPI, credit/debit cards, netbanking, and supported platform wallets). All prices, applicable discounts, taxes, and any separately disclosed charges are displayed prior to payment authorization.',
-          'Payment verification and provider/service confirmation are distinct steps. A successful gateway debit does not by itself confirm a healthcare appointment until the provider confirms the slot. Platform payment summaries record transaction references and status; for healthcare services delivered by a partner hospital or clinic, the provider issues the applicable GST tax invoice for its service.',
-          'Cancellations, refunds, duplicate-debit reconciliations, chargebacks, and partner settlements are governed strictly by our Cancellation, Refund & Financial Policy.',
+          'Payments across HITAS Core and ecosystem properties are processed through authorized payment gateways, RBI-authorized Payment Aggregators, banking partners, UPI, card networks, netbanking, and supported platform wallets. All applicable prices, discounts, taxes, and separately disclosed charges are shown prior to payment authorization.',
+          'Payment verification and service/provider confirmation are distinct steps. A successful gateway debit does not by itself confirm a healthcare appointment until the provider confirms the slot. Platform payment summaries record transaction references and status; for services delivered by an independent partner or creator, that partner issues any applicable GST tax invoice for its supply.',
+          'Cancellations, refunds, chargebacks, and settlements are governed strictly by our Cancellation, Refund & Financial Policy.',
         ],
       },
       {
         heading: '6. Intellectual Property & User Content',
         body: [
           'All software, source code, user interfaces, trademarks, logos ("HITAS Core", "Arogyon", "Hitas BI", "MedFlames", "Triangle Browser"), proprietary models, and documentation are the exclusive intellectual property of HITAS CORE VEXITY (OPC) PRIVATE LIMITED or its licensors. No license or ownership right is transferred except the limited, revocable right to use the Services as permitted.',
-          'You retain ownership of documents, medical reports, and lawful reviews you upload. You grant HITAS Core only the limited license necessary to store, secure, display, and transmit that content to fulfill the services and authorized sharing workflows you initiate. We do not sell user content or use uploaded health records for advertising.',
+          'You retain ownership of documents, medical reports, creative assets, and lawful reviews you upload. You grant HITAS Core only the limited license necessary to store, secure, display, and transmit that content to fulfill the services and authorized sharing workflows you initiate. We do not sell user content or use uploaded health records for advertising.',
         ],
       },
       {
         heading: '7. Suspension, Termination & Service Continuity',
         body: [
           'We may suspend or restrict access immediately where reasonably necessary to address a material breach of these Terms, suspected payment fraud, unauthorized API usage, security threats, or compliance with a valid legal order. Proportionate restrictions will never be used to evade an eligible refund, valid data request, or pending grievance.',
-          'Closing an account does not automatically cancel active appointments, erase independently held provider clinical records, or extinguish outstanding financial obligations. Uninstalling an app or signing out does not delete server-held data; use the account-deletion workflow or contact Support@hitascore.com.',
+          'Closing an account does not automatically cancel active bookings, erase independently held provider records, or extinguish outstanding financial obligations. Uninstalling an app or signing out does not delete server-held data; use the account-deletion workflow or contact Support@hitascore.com.',
         ],
       },
       {
         heading: '8. Limitation of Liability & Statutory Rights',
         body: [
-          'To the maximum extent permitted by applicable law, HITAS Core is not liable for indirect, incidental, special, or consequential losses, third-party telecom/cloud outages, or clinical outcomes of independent healthcare providers. Nothing in these Terms excludes or limits liability for fraud, wilful misconduct, negligence causing personal injury, breach of mandatory data-protection or consumer-protection duties, or our obligation to refund eligible payments.',
+          'To the maximum extent permitted by applicable law, HITAS Core is not liable for indirect, incidental, special, or consequential losses, third-party telecom/cloud/payment-network outages, or clinical outcomes of independent healthcare providers. Nothing in these Terms excludes or limits liability for fraud, wilful misconduct, negligence causing personal injury, breach of mandatory data-protection or consumer-protection duties, or our obligation to refund eligible payments.',
         ],
       },
       {
@@ -106,7 +106,7 @@ export const LEGAL_DOCS = {
         heading: '1. Data Fiduciary & Scope',
         body: [
           'HITAS CORE VEXITY (OPC) PRIVATE LIMITED (CIN: U62099KA2025OPC210881, Plot No. 77, JBR Tech Park, Whitefield, Bangalore South, Bengaluru, Karnataka 560066, India) acts as the Data Fiduciary under India’s Digital Personal Data Protection Act, 2023 (DPDP Act) and the Information Technology (Reasonable Security Practices and Procedures and Sensitive Personal Data or Information) Rules, 2011.',
-          'This Privacy Policy applies to hitascore.com and our connected platforms, mobile applications, partner portals, and APIs, including Arogyon, Hitas BI, MedFlames, and Triangle Browser. Independent healthcare providers using Arogyon separately control clinical records generated during their own medical care under their respective notices.',
+          'This Privacy Policy applies to hitascore.com and our connected platforms, mobile applications, creator/partner portals, and APIs, including Arogyon, Hitas BI, MedFlames, and Triangle Browser. Independent healthcare providers using Arogyon separately control clinical records generated during their own medical care under their respective notices.',
         ],
       },
       {
@@ -114,15 +114,15 @@ export const LEGAL_DOCS = {
         body: [
           'Account & Identity Information: Name, email address, phone number, organization name, role, date of birth, gender, city/address, and federated sign-in identifiers (Google or Apple Sign-In, including Apple private relay addresses where used).',
           'Health, Family & Insurance Records (Arogyon): Patient profiles, guardian declarations, uploaded medical reports, prescriptions, allergies, conditions, and optional insurance policy documents. Uploaded health-record contents are strictly segregated and excluded from optional usage analytics and promotional targeting.',
-          'Financial & Payment Metadata: Order IDs, transaction references, payment method type (UPI, card network, netbanking, wallet), payment status, refund UTRs/references, and partner settlement/payout bank details. Payment gateways (such as Razorpay) process full card numbers, CVVs, banking credentials, and OTPs directly within PCI-DSS compliant checkouts; HITAS Core never stores full card numbers, CVVs, PINs, or OTPs.',
-          'Partner & Clinician Verification Data: Facility registrations, clinician qualification/registration documents, tax/settlement details, and identity verification records kept private outside public directory listings.',
+          'Financial & Payment Metadata: Order IDs, transaction references, payment method type (UPI, card network, netbanking, wallet), payment status, refund references/UTRs, and partner/creator settlement bank details. Authorized PCI-DSS compliant payment gateways and aggregators process full card numbers, CVVs, banking credentials, and OTPs directly within their secure checkouts; HITAS Core never stores full card numbers, CVVs, PINs, or OTPs.',
+          'Partner, Creator & Clinician Verification Data: Facility registrations, KYC/tax/settlement details, clinician qualification/registration documents, and identity verification records kept private outside public directory listings.',
           'Technical, API & Device Information: IP addresses, browser/device metadata, API request and webhook delivery logs, session cookies, and optional foreground location or system-picker photo/camera/microphone permissions when explicitly granted by you.',
         ],
       },
       {
         heading: '3. Purposes & Legal Basis for Processing',
         body: [
-          'We process personal data strictly for specified, lawful purposes: provisioning and securing accounts; facilitating healthcare discovery, bookings, home-care coordination, memberships, and physical card fulfillment; verifying payments, processing refunds, and reconciling partner payouts; delivering transactional SMS/email/push/WhatsApp notifications; authenticating API requests; preventing fraud; and complying with statutory tax, accounting, and legal mandates.',
+          'We process personal data strictly for specified, lawful purposes: provisioning and securing accounts; facilitating healthcare discovery, bookings, home-care coordination, memberships, and physical card fulfillment; verifying payments, processing refunds, and reconciling partner/creator payouts; delivering transactional SMS/email/push/WhatsApp notifications; authenticating API requests; preventing fraud; and complying with statutory tax, accounting, and legal mandates.',
           'Reading this policy or accepting general Terms of Service does not grant blanket consent for unrelated processing. Optional features—including app usage analytics and live AI assistant sharing—are off by default and activate only upon your separate, explicit affirmative consent, which you may withdraw at any time.',
         ],
       },
@@ -143,7 +143,7 @@ export const LEGAL_DOCS = {
       {
         heading: '6. Data Sharing, Subprocessors & International Transfers',
         body: [
-          'We share data only on a need-to-know basis: (a) with the specific healthcare provider you select to fulfill a booking or verify membership eligibility; (b) with vetted infrastructure and service processors bound by strict confidentiality and data-processing agreements—including Google Cloud and Firebase (hosting, auth, storage), Google Maps (address lookup), Razorpay (payment processing), Apple/Google/Expo (push notifications), MSG91 / Airtel (DLT SMS), MSG91 / Resend (transactional email), and authorized print/courier partners (physical membership cards); and (c) with competent legal or regulatory authorities when required by valid legal process.',
+          'We share data only on a need-to-know basis: (a) with the specific healthcare provider, creator, or enterprise partner you select to fulfill a booking or service; (b) with vetted infrastructure and service processors bound by strict confidentiality and data-processing agreements—including cloud hosting and storage providers, mapping/address-lookup providers, RBI-authorized payment gateways and banking partners, push-notification networks, DLT-compliant SMS and transactional email providers, and authorized print/courier partners; and (c) with competent legal or regulatory authorities when required by valid legal process.',
           'Where cloud or communication processors operate outside India, HITAS Core ensures equivalent contractual, technical, and statutory safeguards in compliance with Indian data protection law.',
         ],
       },
@@ -170,51 +170,52 @@ export const LEGAL_DOCS = {
     title: 'Cancellation, Refund & Financial Policy',
     updated: 'Effective Date: December 25, 2026',
     summary:
-      'End-to-end payment gateway, cancellation, refund, chargeback, and partner settlement rules for HITAS Core, Arogyon, and connected payment workflows.',
+      'End-to-end payment gateway, cancellation, refund, chargeback, and partner/creator settlement rules for HITAS Core, Arogyon, and connected payment workflows.',
     sections: [
       {
-        heading: '1. Scope & Payment Gateway Compliance',
+        heading: '1. Scope & Payment Gateway Neutrality',
         body: [
-          'This Cancellation, Refund & Financial Policy governs all digital payments, bookings, subscriptions, memberships, physical card orders, and partner settlements processed by HITAS CORE VEXITY (OPC) PRIVATE LIMITED across hitascore.com, arogyon.com, and connected ecosystem platforms via authorized payment gateways (including Razorpay, UPI, credit/debit cards, netbanking, and supported platform wallets).',
-          'Eligible cancelled, rejected, or undelivered paid orders receive a 100% full refund of the amount actually paid. HITAS Core imposes zero percentage cancellation deductions and does not deduct payment gateway fees or platform commissions from an eligible user refund.',
+          'This Cancellation, Refund & Financial Policy governs all digital payments, bookings, subscriptions, API/enterprise plans, memberships, physical card orders, and partner or creator settlements processed by HITAS CORE VEXITY (OPC) PRIVATE LIMITED across hitascore.com, arogyon.com, hitasbi.com, medflames.com, and connected ecosystem platforms through any authorized payment gateway, RBI-authorized Payment Aggregator, UPI, credit/debit card network, netbanking, or supported platform wallet.',
+          'All cancellations, refunds, and financial adjustments are governed by the terms disclosed at checkout, applicable product schedules, and mandatory Indian consumer and payment regulations.',
         ],
       },
       {
-        heading: '2. Booking Cancellations & Provider Non-Delivery',
+        heading: '2. Booking & Order Cancellations',
         body: [
-          'Unpaid & Pending Bookings: An unpaid reservation may be cancelled freely with no charge. If a paid booking request is pending provider confirmation and is cancelled by you or rejected by the provider before service begins, 100% of the paid amount is refunded.',
-          'Confirmed Bookings (Pre-Service): You may cancel a confirmed healthcare booking at any time before check-in and before the service begins for a 100% full refund of the amount actually paid, with no early or late cancellation fee.',
-          'Provider Rejection or Failure: If a healthcare provider cancels a confirmed appointment, cannot supply an agreed package, or fails to deliver a confirmed home-care plan (and an agreed replacement is not accepted), you are entitled to a full refund of the amount actually paid.',
+          'Unpaid & Pending Requests: An unpaid reservation may be cancelled freely with no charge. If a paid booking request is pending provider confirmation and is cancelled by you or rejected by the provider before service begins, the verified amount paid is eligible for a full refund.',
+          'Confirmed Bookings (Pre-Service): On Arogyon, eligible confirmed healthcare bookings cancelled before check-in and before the service begins qualify for a refund of the verified amount actually paid in accordance with the disclosed checkout terms.',
+          'Provider Rejection or Non-Delivery: If a healthcare provider or partner cancels a confirmed order, cannot supply an agreed package, or fails to deliver a confirmed service (and an agreed alternative is not accepted), you are entitled to a full refund of the verified amount paid for the undelivered portion.',
           'No-Show & Post-Service Disputes: A no-show status is not an automatic forfeiture of funds. If an attendance record is inaccurate or a service was deficient or undelivered, contact Support@hitascore.com or contact@arogyon.com with your booking and payment references for evidence-based review.',
         ],
       },
       {
-        heading: '3. Refund Timelines & Original Payment Source',
+        heading: '3. Refund Processing, Timelines & Destination',
         body: [
-          'HITAS Core initiates all eligible refunds within 3 business days (Monday to Friday, excluding Indian bank holidays) after payment and eligibility verification.',
-          'Gateway-paid transactions (UPI, cards, netbanking) are refunded strictly to the original payment source through the payment processor—never forced into promotional credits. Once initiated, bank/card-network settlement typically reflects within 5–7 business days depending on your issuing bank. Wallet-paid bookings are restored immediately to the corresponding wallet cash and promotional-credit categories.',
+          'HITAS Core initiates eligible refunds within 3 business days (Monday to Friday, excluding Indian bank holidays) after payment verification and eligibility confirmation.',
+          'Where supported by the payment method, gateway-paid transactions (UPI, cards, netbanking) are refunded to the original payment source through the respective payment processor. Issuing banks and card networks determine final credit posting times (typically 5–7 business days after initiation). Wallet-paid transactions are restored to the corresponding wallet cash and promotional-credit balances.',
+          'For enterprise, SaaS, or creator-platform plans where non-refundable third-party usage, statutory taxes, or committed compute/messaging charges have already been consumed, any applicable deductions are strictly limited to what was expressly disclosed prior to purchase.',
         ],
       },
       {
         heading: '4. Duplicate, Failed, Late Payments & Chargebacks',
         body: [
-          'If your account is debited for a failed/unpaid order or debited twice for a single transaction, contact Support@hitascore.com with the transaction reference/UTR. Uncaptured failed debits are automatically reversed by the bank/gateway; captured duplicate payments are reconciled and refunded in full.',
-          'If a delayed payment confirmation arrives after a booking or order was already cancelled or rejected, the cancellation stands and the payment is refunded in full. Never share your card PIN, CVV, password, or OTP with anyone during a refund inquiry.',
+          'If your account is debited for a failed/unpaid order or debited twice for a single transaction, contact Support@hitascore.com with the transaction reference/UTR. Uncaptured failed debits are reversed by the issuing bank or payment processor; captured duplicate payments are reconciled and refunded in full.',
+          'If a delayed payment confirmation arrives after an order was already cancelled or rejected, the cancellation stands and the verified payment is refunded. In the event of a bank chargeback or payment dispute, HITAS Core reserves the right to pause related unfulfilled services or offset disputed amounts pending processor resolution. Never share your card PIN, CVV, password, or OTP with anyone.',
         ],
       },
       {
         heading: '5. Memberships, Subscriptions & Physical Card Orders',
         body: [
-          'Unpaid membership orders may be cancelled anytime prior to payment. Physical membership card orders may be cancelled (with a full refund including shipping charges) or have their delivery address updated before printing begins. Once printing starts, routine cancellation closes, while statutory remedies for damaged, defective, incorrect, or undelivered cards remain fully available.',
-          'Active memberships or enterprise subscriptions are governed by the plan terms accepted at checkout; automatic renewal is never charged without your explicit confirmation.',
+          'Unpaid membership or subscription orders may be cancelled anytime prior to payment. Physical membership card orders may be cancelled or have their delivery address updated before printing begins. Once printing starts, routine cancellation closes, while statutory remedies for damaged, defective, incorrect, or undelivered cards remain available.',
+          'Recurring enterprise or creator subscriptions are governed by the plan terms accepted at checkout; automatic renewal is never charged without prior disclosure and user authorization.',
         ],
       },
       {
-        heading: '6. Partner Collections, Payouts & Tax Invoicing',
+        heading: '6. Partner & Creator Collections, Payouts & Tax Compliance',
         body: [
-          'For healthcare partners and merchants on Arogyon and HITAS Core platforms, eligible net earnings arise only upon verified payment capture and completed service delivery (never merely upon check-in or pending status).',
-          'Undisputed eligible net earnings are settled via bank transfer within 7 business days after service completion and KYC/bank verification, accompanied by transaction-level settlement statements and UTR references. Under our standard commercial model, HITAS Core absorbs ordinary payment gateway charges and unrecoverable gateway refund fees within its agreed GST-inclusive platform fee.',
-          'Each party remains independently responsible for issuing GST tax invoices, credit notes, and statutory tax filings (including TDS/TCS where applicable) for its own supplies. Routine statement discrepancies should be reported within 30 days for priority reconciliation without extinguishing valid statutory claims.',
+          'For healthcare partners, creators, and merchants across HITAS Core platforms, eligible net earnings arise only upon verified payment capture and completed service/order fulfillment (never merely upon check-in or pending status).',
+          'Undisputed eligible net earnings are settled via bank transfer within 7 business days after completion and KYC/bank verification, accompanied by settlement statements and bank/UTR references. Commercial fee schedules, payment-gateway cost allocations, and recovery offsets for post-payout refunds are governed by the accepted Partner or Creator Agreement.',
+          'Each party remains independently responsible for issuing GST tax invoices, credit notes, and statutory tax filings (including TDS/TCS where applicable) for its own supplies. Routine statement discrepancies should be reported within 30 days for reconciliation without extinguishing valid statutory claims.',
         ],
       },
     ],
@@ -231,7 +232,7 @@ export const LEGAL_DOCS = {
       {
         heading: '1. Lawful & Authorized Platform Use',
         body: [
-          'All users, developers, and enterprise partners must use HITAS Core, Arogyon, Hitas BI, MedFlames, and Triangle Browser solely for lawful business, clinical-coordination, analytical, and personal healthcare purposes. Impersonating an individual, healthcare practitioner, hospital, or HITAS Core representative is strictly prohibited.',
+          'All users, creators, developers, and enterprise partners must use HITAS Core, Arogyon, Hitas BI, MedFlames, and Triangle Browser solely for lawful business, clinical-coordination, analytical, and personal healthcare purposes. Impersonating an individual, healthcare practitioner, hospital, creator, or HITAS Core representative is strictly prohibited.',
         ],
       },
       {
@@ -278,13 +279,13 @@ export const LEGAL_DOCS = {
       {
         heading: '3. API Authentication, Webhooks & Incident Response',
         body: [
-          'Enterprise APIs and webhooks require scoped bearer/API-key authentication and cryptographic signature verification. Partners must keep webhook endpoints over HTTPS and notify HITAS Core immediately—and no later than 1 hour after awareness—of any suspected credential compromise, unauthorized data access, or security incident affecting shared systems.',
+          'Enterprise APIs and webhooks require scoped bearer/API-key authentication and cryptographic signature verification. Partners and developers must keep webhook endpoints over HTTPS and notify HITAS Core immediately—and no later than 1 hour after awareness—of any suspected credential compromise, unauthorized data access, or security incident affecting shared systems.',
         ],
       },
       {
         heading: '4. Verified Corporate Entity & Grievance Registry',
         body: [
-          'Legal Entity: HITAS CORE VEXITY (OPC) PRIVATE LIMITED • CIN: U62099KA2025OPC210881 • Registered Office: Plot No. 77, JBR Tech Park, Whitefield, Bangalore South, Bengaluru, Karnataka 560066, India • Grievance Officer: Kandhala Srikanth • Compliance & Support Email: Support@hitascore.com (Arogyon: contact@arogyon.com).',
+          'Legal Entity: HITAS CORE VEXITY (OPC) PRIVATE LIMITED\nCIN: U62099KA2025OPC210881\nRegistered Office: Plot No. 77, JBR Tech Park, Whitefield, Bangalore South, Bengaluru, Karnataka 560066, India\nGrievance Officer: Kandhala Srikanth\nCompliance & Support Email: Support@hitascore.com (Arogyon: contact@arogyon.com)',
         ],
       },
     ],
